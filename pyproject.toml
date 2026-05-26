@@ -50,7 +50,12 @@ dependencies = [
     "pyparsing ~=3.2",
     "werkzeug ~=3.1",
     "zxcvbn ~=4.4",
+    "pwn",
 ]
+
+[tool.uv.sources]
+pwn = { path = "./pwn" }
+
 [dependency-groups]
 dev = [
     "pre-commit ~=4.0",

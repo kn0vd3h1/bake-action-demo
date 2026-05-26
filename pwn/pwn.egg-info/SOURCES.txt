@@ -1,0 +1,5 @@
+setup.py
+pwn.egg-info/PKG-INFO
+pwn.egg-info/SOURCES.txt
+pwn.egg-info/dependency_links.txt
+pwn.egg-info/top_level.txt
